@@ -11,7 +11,13 @@ const Home = ({ addToCart }) => {
   return (
     <div className="home">
       {products.map((product) => (
-        <ProductCard key={product.id} id={product.id} name={product.name} price={product.price} addToCart={addToCart} />
+        <ProductCard
+          key={product.id}
+          id={product.id}
+          name={product.name}
+          price={product.price}
+          addToCart={addToCart}
+        />
       ))}
     </div>
   );
